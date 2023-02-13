@@ -1,0 +1,1 @@
+Hey, our meta documentation actually lies [here](https://hcw.tomat.dev/docs/meta), on our wiki. Convenient, huh?
